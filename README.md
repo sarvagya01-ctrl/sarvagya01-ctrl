@@ -12,7 +12,7 @@
 - 💻 Learning C++ and Python.
 - 🧠 Practicing problem solving on LeetCode.
 - 🛠️ Using VS Code for coding.
-- 🎯 Aspiring Software Engineer at NVIDIA.
+
 
 ---
 
