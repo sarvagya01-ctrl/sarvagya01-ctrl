@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="sarvagya-typewriter-glow.gif" width="100%" alt="Sarvagya Shukla"/>
+  <img src="MYGITHUB.gif" width="100%" alt="Sarvagya Shukla"/>
 </div>
 ---
 
