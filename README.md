@@ -54,6 +54,30 @@
 
 ---
 
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sarvagya01-ctrl&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarvagya01-ctrl&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=sarvagya01-ctrl&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
 
 <!--
 **sarvagya01-ctrl/sarvagya01-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
