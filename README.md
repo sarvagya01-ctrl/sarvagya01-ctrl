@@ -1,8 +1,6 @@
-
 <div align="center">
-  <img src="./space-banner.png" alt="Sarvagya Shukla Space Banner" width="100%">
+  <img src="./githubprofile.svg" width="100%" alt="Sarvagya Shukla"/>
 </div>
-
 ---
 
 
