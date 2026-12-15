@@ -1,4 +1,7 @@
-## Hi there 👋
+
+<div align="center">
+  <img src="./space-banner.png" alt="Sarvagya Shukla Space Banner" width="100%">
+</div>
 
 <!--
 **sarvagya01-ctrl/sarvagya01-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
