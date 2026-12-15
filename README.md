@@ -30,13 +30,7 @@
 
 ---
 
-## 📊 LeetCode Statistics
 
-<p align="center">
-  <a href="https://leetcode.com/u/sarvagya_shukla-01/">
-    <img src="https://leetcard.jacoblin.cool/sarvagya_shukla-01?theme=dark&font=Fira+Code&ext=activity" width="500" alt="LeetCode Stats"/>
-  </a>
-</p>
 
 ---
 
