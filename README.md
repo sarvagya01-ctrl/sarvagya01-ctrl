@@ -3,6 +3,58 @@
   <img src="./space-banner.png" alt="Sarvagya Shukla Space Banner" width="100%">
 </div>
 
+---
+
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech CSE (AI & ML) student at NIET.
+- 💻 Learning C++ and Python.
+- 🧠 Practicing problem solving on LeetCode.
+- 🛠️ Using VS Code for coding.
+- 🎯 Aspiring Software Engineer at NVIDIA.
+
+---
+
+## ⚡ Skills & Tools
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🧩 Coding Profiles
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+
+---
+
+## 📊 LeetCode Statistics
+
+<p align="center">
+  <a href="https://leetcode.com/u/sarvagya_shukla-01/">
+    <img src="https://leetcard.jacoblin.cool/sarvagya_shukla-01?theme=dark&font=Fira+Code&ext=activity" width="500" alt="LeetCode Stats"/>
+  </a>
+</p>
+
+---
+
+---
+
+---
+
+
+
+<p align="center">
+  <i>Learning, building and improving every day.</i>
+</p>
+
+---
+
+
 <!--
 **sarvagya01-ctrl/sarvagya01-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
